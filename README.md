@@ -40,3 +40,9 @@ I build and operate cloud infrastructure and delivery pipelines that help bankin
 - LinkedIn: [Krishna Reddy](https://www.linkedin.com/in/krishna-reddy-b43965202/)
 - Location: New York
 - GitHub: [@Krishnareddy2000](https://github.com/Krishnareddy2000)
+### Resume
+
+Resume available: [Krishna Reddy — Resume (PDF)](./krishna-reddy-resume.pdf)
+
+- LinkedIn: [Krishna Reddy](https://www.linkedin.com/in/krishna-reddy-b43965202/)
+- Email: [kittu042000@gmail.com](mailto:kittu042000@gmail.com)
